@@ -1,0 +1,10 @@
+Welcome to the rda-hst wiki!
+
+This is my test wiki for my Buy the high score dummy project.
+
+[[sub page]]
+[[sub page1]]
+[[sub page2]]
+[[sub page3]]
+[[sub page4]]
+[[sub page5]]
